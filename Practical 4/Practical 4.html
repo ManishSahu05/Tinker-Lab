@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>My Resume</title>
+<style>
+      * {
+           box-sizing: border-box;
+           margin: 0;
+           padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172a3a;
+            color: white;
+            padding: 25px;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .profile {
+            width: 130px;
+            height: 160px;
+            border: 3px solid white;
+            object-fit: cover;
+        }
+
+        .details h1 {
+            margin-bottom: 8px;
+        }
+
+        .details a {
+            color: #ffd166;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        .details a:hover {
+            text-decoration: underline;
+        }
+
+        nav {
+            background: #1f506b;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        section {
+            background: white;
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        h2 {
+            color: #1f506b;
+            border-bottom: 2px solid #1f506b;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 10px;
+        }
+
+        th {
+            background: #d9eef7;
+        }
+
+        .skills {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            background: #b7dfea;
+            padding: 15px;
+            flex: 1;
+            min-width: 120px;
+            text-align: center;
+            border-radius: 6px;
+        }
+
+        .project {
+            background: #f1f6f8;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 5px solid #1f506b;
+        }
+
+        .project a {
+            color: #1f506b;
+            font-weight: bold;
+        }
+
+        form {
+            max-width: 600px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #1f506b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #172a3a;
+        }
+
+        footer {
+            background: #172a3a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        footer a {
+            color: #ffd166;
+            margin: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                display: block;
+                margin: 8px;
+            }
+
+            section {
+                width: 95%;
+            }
+
+            .skills {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header id="home">
+    <div class="header-content">
+    <img src="Photograph.jpg" alt="Profile Photo" class="profile">
+    <div class="details">
+          <h1>Manish Sahu</h1>
+          <p>B.Tech Computer Science Student</p>
+          <p>Web Developer | Programmer</p>
+      <p>
+        <a href="mailto:yourname@gmail.com">Email</a>
+        <a href="https://github.com/" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+      </p>
+    </div>
+    </div>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="education">
+<h2>Education</h2>
+<table>
+  <tr>
+    <th>Qualification</th>
+    <th>Institute</th>
+    <th>Year</th>
+  </tr>
+  <tr>
+    <td>B.Tech Computer Science</td>
+    <td>Symbiosis Institute Of Technology</td>
+    <td>2026</td>
+  </tr>
+  <tr>
+    <td>12th</td>
+    <td>DPS School</td>
+    <td>2025</td>
+  </tr>
+</table>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">C++</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Pothole Detector</h3>
+        <p>Pothole detection project using Python and machine learning.</p>
+        <a href="https://github.com/" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>RAG Chatbot</h3>
+        <p>AI chatbot project using Python and RAG concepts.</p>
+        <a href="https://github.com/" target="_blank">View Project</a>
+    </div>
+
+    <div class="project">
+        <h3>Learning Management System</h3>
+        <p>Website for managing courses and learning materials.</p>
+        <a href="https://github.com/" target="_blank">View Project</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter Your Name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter Your Email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Enter Your Message" required></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>@Manish Sahu</p>
+    <a href="#home">Back to Top</a>
+    <a href="mailto:myname@gmail.com">Email</a>
+</footer>
+
+</body>
+</html>
